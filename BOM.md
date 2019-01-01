@@ -12,8 +12,6 @@
 * 4x - extrusion 2040 - nut 6 - 340mm
 * 4x - extrusion 2040 - nut 6 - 310mm
 * 4x - extrusion 2040 - nut 6 - 440mm
-
 * 2x - extrusion 2020 - nut 6 - 140mm
 * 2x - extrusion 2020 - nut 6 - 330mm
-
 * 2x - Guided Rod Cf53 - 8mm - 340mm
