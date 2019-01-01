@@ -9,9 +9,11 @@
 * 60x - lock washers M5
 
 #### Frame set
-* 4x - extrusion 2040 - nut 6 - 340mm
-* 4x - extrusion 2040 - nut 6 - 310mm
-* 4x - extrusion 2040 - nut 6 - 440mm
-* 2x - extrusion 2020 - nut 6 - 140mm
-* 2x - extrusion 2020 - nut 6 - 330mm
+##### Extrusions (Nut 6)
+* 4x - 2040 - 340mm
+* 4x - 2040 - 310mm
+* 4x - 2040 - 440mm
+* 2x - 2020 - 140mm
+* 2x - 2020 - 330mm
+##### Other
 * 2x - Guided Rod Cf53 - 8mm - 340mm
